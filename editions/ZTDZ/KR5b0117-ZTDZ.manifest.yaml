@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0117/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0117/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 七域修真證品圖
+  date: '2015-08-28 23:49:37.771548'
+  source:
+    repository: kanripo
+    path: KR5b0117
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0117_000-ZTDZ.yaml, hash: 'sha256:390bda5f2a0a46ac7ef8cc1327feb06d2fe5e7167c5214d59482008e8ba6b9bf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0117_000-ZTDZ.markers.yaml, hash: 'sha256:3754d4e32ced08bcd0ca7e9f1cbccebf1eceda844309408c3395efece9c92f4b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0117_SJB_000-060693c
+    span:
+    - body
+    - 0
+    - 2065
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:b53204629a0441badc6af8df55aad8b416fd4bf39773698cb651b0151db4bf7b
