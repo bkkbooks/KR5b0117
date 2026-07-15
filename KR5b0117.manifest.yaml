@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5b0117/v1
 canonical_location: https://kanripo.org/bkk/KR5b0117/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 七域修真證品圖
   identifiers:
@@ -32,9 +32,9 @@ editions:
 - short: SJB
 assets:
   parts:
-  - {seq: 0, filename: KR5b0117_000.yaml, hash: 'sha256:d7f06abb1a97adf7a6248047c9228b276224ebaad7a5c3e5bb7e85a4a261d2c6'}
+  - {seq: 0, filename: KR5b0117_000.yaml, hash: 'sha256:5509be4f11941917d11844c932b0c0c34d1707f22c6414055cd85fc8678c3dfb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5b0117_000.markers.yaml, hash: 'sha256:6db3d52b03473b6a7995f681a73f17de5eb104e08116e6b443bb9ef908435dcc'}
+  - {seq: 0, role: markers, filename: assets/KR5b0117_000.markers.yaml, hash: 'sha256:f6e038ec302c971a55346e0153b90afa4b6e30c0949c53f53267ed5de48d82cb'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,4 +46,7 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:56bc87b456449b8aae9c411f6fbc0f7f49e4376aaf2ca5914a6992d9fad4234f
+hash: sha256:0546bbe37ceff08524941a1c3410e3f11b856dadddf073b53a2eec79c721814a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
